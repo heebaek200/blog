@@ -20,6 +20,10 @@ spring:
   sql:
     init:
       data-locations: classpath:db/data.sql
+app:
+  jwt:
+    # 실습용 서명 키는 앱을 시작할 때마다 새로 생성한다.
+    secret: "${random.uuid}${random.uuid}"
 logging:
   level:
     org.springframework.security.web.DefaultSecurityFilterChain: debug
